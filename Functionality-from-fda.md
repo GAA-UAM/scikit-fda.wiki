@@ -2,7 +2,13 @@ We should provide the functionality offered by the R `fda` package. The followin
 
 # Functions
 
-| Function (`fda`)  | Status        | Function (Python) |
-| ----------------- | ------------- | ----------------- |
-| `AmpPhaseDecomp`  | Unimplemented |
-| `argvalsy.swap`   | Unnecesary    |
+| Function (`fda`)     | Status        | Function (Python)          | Missing                       |
+| -------------------- | ------------- | -------------------------- | ----------------------------- |
+| `AmpPhaseDecomp`     | Unimplemented |
+| `argvalsy.swap`      | Unnecesary    |
+| `arithmetic.basisfd` | Review        | Overload equality operator |
+| `arithmetic.fd`      | Review        | Overload several operators |
+| `as.array3`          | Unnecesary    |
+| `as.fd`              | Partial       | `FDataBasis` constructor   | Construct from spline objects |
+| `as.POSIXct1970`     | Unnecesary    |
+| `axisIntervals`      | Unnecesary    |
