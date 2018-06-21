@@ -13,7 +13,7 @@ We should provide the functionality offered by the R `fda` package. The followin
 
 | Function (`fda`)           | Status        | Function (Python)                                               | Comments                                                      |
 | -------------------------- | ------------- | --------------------------------------------------------------- | ------------------------------------------------------------- |
-| `AmpPhaseDecomp`           | Unimplemented |
+| `AmpPhaseDecomp`           | Unimplemented | Part of a register API                                          |
 | `argvalsy.swap`            | Unnecessary   |
 | `arithmetic.basisfd`       | Review        | Overload equality operator                                      |
 | `arithmetic.fd`            | Review        | Overload several operators                                      |
@@ -96,4 +96,50 @@ We should provide the functionality offered by the R `fda` package. The followin
 | `is.fdSmooth`              | Unnecessary   |
 | `is.Lfd`                   | Unnecessary   |
 | `knots.fd`                 | Implemented   | `knots` attribute in `BSpline` class                           |
-
+| `lambda2df`                | Unimplemented |
+| `lambda2gcv`               | Unimplemented |
+| `landmark.reg.expData`     | Unimplemented | Part of a dataset API                                           |
+| `landmarkreg`              | Unimplemented | Part of a register API                                          |
+| `lines.fd`                 | Unimplemented | Part of a plotting API                                          |
+| `linmod`                   | Unimplemented | Part of a machine learning API                                  |
+| `lip`                      | Unimplemented | Part of a dataset API                                           |
+| `lmeWinsor`                | Unimplemented |
+| `lmWinsor`                 | Unimplemented |
+| `matplot`                  | Unimplemented | Part of a plotting API                                          |
+| `mean.fd`                  | Implemented   | `mean` method in `FDataBasis` class                             |
+| `melanoma`                 | Unimplemented | Part of a dataset API                                           |
+| `monfn`                    | Unimplemented |
+| `monomial`                 | Implemented   | `_compute_matrix` method overwritten in `Monomial` class        |
+| `monomialpen`              | Implemented   | `penalty` method overwritten in `Monomial` class                |
+| `MontrealTemp`             | Unimplemented | Part of a dataset API                                           |
+| `nondurables`              | Unimplemented | Part of a dataset API                                           |
+| `norder`                   | Implemented   | `order` attribute in `BSpline` class                            |
+| `objAndNames`              | Unnecessary   |
+| `odesolv`                  | Unnecessary   |
+| `onechild`                 | Unimplemented | Part of a dataset API                                           |
+| `pca.fd`                   | Unimplemented |
+| `pda.fd`                   | Unimplemented |
+| `pda.overlay`              | Unimplemented | Part of a plotting API                                          |
+| `phaseplanePlot`           | Unimplemented | Part of a plotting API                                          |
+| `pinch`                    | Unimplemented | Part of a dataset API                                           |
+| `plot.basisfd`             | Implemented   | `plot` method in `Basis` class                                  |
+| `plot.cca.fd`              | Unimplemented | Part of a plotting API                                          |
+| `plot.fd`                  | Implemented   | `plot` method in `FDataBasis` class                             |
+| `plot.Lfd`                 | Unimplemented | Part of a plotting API                                          |
+| `plot.lmWinsor`            | Unimplemented | Part of a plotting API                                          |
+| `plot.pca.fd`              | Unimplemented | Part of a plotting API                                          |
+| `plot.pda.fd`              | Unimplemented | Part of a plotting API                                          |
+| `plotbeta`                 | Unimplemented | Part of a plotting API                                          |
+| `plotfit`                  | Unimplemented | Part of a plotting API                                          |
+| `plotreg.fd`               | Unimplemented | Part of a plotting API                                          |
+| `plotscores`               | Unimplemented | Part of a plotting API                                          |
+| `polyg`                    | Unimplemented |
+| `polygpen`                 | Unimplemented |
+| `powerbasis`               | Unimplemented |
+| `powerpen`                 | Unimplemented |
+| `ppBspline`                | Unnecessary   |
+| `predict.fRegress`         | Unimplemented | Part of a machine learning API                                  |
+| `predict.lmeWinsor`        | Unimplemented |
+| `predict.lmWinsor`         | Unimplemented |
+| `project.basis`            | Implemented   | `from_data` factory method of class `FDataBasis`                | 
+ 
