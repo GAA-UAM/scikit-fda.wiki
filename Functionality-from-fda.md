@@ -1,11 +1,12 @@
 We should provide the functionality offered by the R `fda` package. The following is the list of functionalities provided in the `fda` package, their implementation status and how are they implemented.
 
 # Classes
-| Class (`fda`) | Status        | Class (Python)                                        | Comments                        |
-| ------------- | ------------- | ----------------------------------------------------- | ------------------------------- |
+| Class (`fda`) | Status        | Class (Python)                                        | Comments                                                          |
+| ------------- | ------------- | ----------------------------------------------------- | ----------------------------------------------------------------- |
 | `fd`          | Implemented   | `FDataBasis`
 | `fdPar`       | Unimplemented |
 | `fdSmooth`    | Unimplemented |
+| `Lfd`         | Unimplemented |                                                       | Currently we use a list of coefficients. A class could be better. |
 | `Taylor`      | Unimplemented |
 
 # Functions
@@ -54,13 +55,45 @@ We should provide the functionality offered by the R `fda` package. The followin
 | `dirs`                     | Unnecessary   |
 | `Eigen`                    | Unnecessary   |
 | `eigen.pda`                | Unimplemented |
-| `eval.basis`               | Implemented   | `evaluate` method of class `Basis`                              |
+| `eval.basis`               | Implemented   | `evaluate` method of class `Basis`                              | Missing linear operator support                                |                         
 | `eval.bifd`                | Unnecessary   |
 | `eval.fd`                  | Implemented   | `evaluate` method and `__call__` operator of class `FDataBasis` |
 | `eval.monfd`               | Unimplemented |
-| `eval.penalty              | Implemented   | `penalty` method in `Basis` class                               | 
+| `eval.penalty`             | Implemented   | `penalty` method in `Basis` class                               | 
 | `eval.posfd`               | Unimplemented | 
 | `evaldiag.bifd`            | Unnecessary   |
 | `expon`                    | Unimplemented |
 | `exponentiate.fd`          | Unimplemented |
 | `exponpen`                 | Unimplemented |
+| `fbplot`                   | Unimplemented | Part of a plotting API                                          |
+| `fd2list`                  | Unnecessary   |
+| `fdaMatlabPath`            | Unnecessary   |
+| `fdlabels`                 | Unimplemented |
+| `file.copy2`               | Unnecessary   |
+| `fourier`                  | Implemented   | `_compute_matrix` method overwritten in `Fourier` class         |
+| `fourierpen`               | Implemented   | `penalty` method overwritten in `Fourier` class                 |
+| `Fperm.fd`                 | Unimplemented |
+| `fRegress`                 | Unimplemented | Part of a machine learning API                                  |
+| `fRegress.CV`              | Unimplemented |
+| `fRegress.stderr`          | Unimplemented |
+| `Fstat.fd`                 | Unimplemented |
+| `gait`                     | Unimplemented | Part of a dataset API                                           |
+| `geigen`                   | Unnecessary   |
+| `getbasismatrix`           | Implemented   | `evaluate` method of class `Basis`                              |
+| `getbasispenalty`          | Implemented   | `penalty` method in `Basis` class                               |
+| `getbasisrange`            | Implemented   | `domain_range` attribute in `Basis` class                       |
+| `growth`                   | Unimplemented | Part of a dataset API                                           |
+| `handwrit`                 | Unimplemented | Part of a dataset API                                           |
+| `infantGrowth`             | Unimplemented | Part of a dataset API                                           |
+| `inprod`                   | Review        |
+| `inprod.bspline`           | Review        |
+| `int2Lfd`                  | Unimplemented |
+| `intensity.fd`             | Unimplemented |
+| `is.basis`                 | Unnecessary   |
+| `is.eqbasis`               | Unnecessary   |
+| `is.fd`                    | Unnecessary   |
+| `is.fdPar`                 | Unnecessary   |
+| `is.fdSmooth`              | Unnecessary   |
+| `is.Lfd`                   | Unnecessary   |
+| `knots.fd`                 | Implemented   | `knots` attribute in `BSpline` class                           |
+
