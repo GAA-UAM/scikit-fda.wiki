@@ -142,4 +142,38 @@ We should provide the functionality offered by the R `fda` package. The followin
 | `predict.lmeWinsor`        | Unimplemented |
 | `predict.lmWinsor`         | Unimplemented |
 | `project.basis`            | Implemented   | `from_data` factory method of class `FDataBasis`                | 
- 
+| `quadset`                  | Unnecessary   |
+| `readHMD`                  | Unimplemented | Part of a dataset API                                           |
+| `refinery`                 | Unimplemented | Part of a dataset API                                           |
+| `ReginaPrecip`             | Unimplemented | Part of a dataset API                                           |
+| `register.fd`              | Unimplemented | Part of a register API                                          |
+| `register.fd0`             | Unimplemented | Part of a register API                                          |
+| `register.newfd`           | Unimplemented | Part of a register API                                          |
+| `residuals.fRegress`       | Unimplemented | Part of a machine learning API                                  |
+| `sd.fd`                    | Unimplemented |
+| `seabird`                  | Unimplemented | Part of a dataset API                                           |
+| `smooth.basis`             | Review        |
+| `smooth.basisPar`          | Unnecessary   |
+| `smooth.bibasis`           | Unnecessary   | Smoothing should be extended to several dimensions              |
+| `smooth.fd`                | Unimplemented |
+| `smooth.fdPar`             | Unimplemented |
+| `smooth.monotone`          | Unimplemented |
+| `smooth.morph`             | Unimplemented |
+| `smooth.pos`               | Unimplemented |
+| `StatSciChinese`           | Unimplemented | Part of a dataset API                                           |
+| `sum.fd`                   | Unimplemented |
+| `summary.basisfd`          | Unimplemented |
+| `summary.bifd`             | Unnecessary   |
+| `summary.fd`               | Unimplemented |
+| `summary.fdPar`            | Unimplemented |
+| `summary.Lfd`              | Unimplemented |
+| `symsolve`                 | Unnecessary   |
+| `TaylorSpline`             | Unimplemented |
+| `tperm.fd`                 | Unimplemented |
+| `var.fd`                   | Implemented   |
+| `varmx`                    | Unnecessary   |
+| `varmx.cca.fd`             | Unimplemented |
+| `varmx.pca.fd`             | Unimplemented |
+| `vec2Lfd`                  | Unnecessary   |
+| `wtcheck`                  | Unnecessary   |
+| `zerofind`                 | Unnecessary   |
