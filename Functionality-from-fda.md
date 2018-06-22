@@ -9,8 +9,27 @@ We should provide the functionality offered by the R `fda` package. The followin
 | `Lfd`         | Unimplemented |                                                       | Currently we use a list of coefficients. A class could be better. |
 | `Taylor`      | Unimplemented |
 
-# Functions
+# Datasets
+| Dataset              |
+| -------------------- |
+| CanadianWeather      |
+| gait                 |
+| growth               |
+| handwrit             |
+| infantGrowth         |
+| landmark.reg.expData |
+| lip                  |
+| melanoma             |
+| MontrealTemp         |
+| nondurables          |
+| onechild             |
+| pinch                |
+| refinery             |
+| ReginaPrecip         |
+| seabird              |
+| StatSciChinese       |
 
+# Functions
 | Function (`fda`)           | Status        | Function (Python)                                               | Comments                                                      |
 | -------------------------- | ------------- | --------------------------------------------------------------- | ------------------------------------------------------------- |
 | `AmpPhaseDecomp`           | Unimplemented | Part of a register API                                          |
@@ -26,7 +45,6 @@ We should provide the functionality offered by the R `fda` package. The followin
 | `bifdPar`                  | Unnecessary   | The functions should accept a list of parameters instead        |
 | `bsplinepen`               | Implemented   | `penalty` method overwritten in `BSpline` class                 |
 | `bsplineS`                 | Implemented   | `_compute_matrix` method overwritten in `BSpline` class         |
-| `CanadianWeather`          | Unimplemented | Part of a dataset API                                           |
 | `cca.fd`                   | Unimplemented |
 | `center.fd`                | Unimplemented |
 | `checkDim3`                | Unnecessary   |
@@ -77,14 +95,10 @@ We should provide the functionality offered by the R `fda` package. The followin
 | `fRegress.CV`              | Unimplemented |
 | `fRegress.stderr`          | Unimplemented |
 | `Fstat.fd`                 | Unimplemented |
-| `gait`                     | Unimplemented | Part of a dataset API                                           |
 | `geigen`                   | Unnecessary   |
 | `getbasismatrix`           | Implemented   | `evaluate` method of class `Basis`                              |
 | `getbasispenalty`          | Implemented   | `penalty` method in `Basis` class                               |
 | `getbasisrange`            | Implemented   | `domain_range` attribute in `Basis` class                       |
-| `growth`                   | Unimplemented | Part of a dataset API                                           |
-| `handwrit`                 | Unimplemented | Part of a dataset API                                           |
-| `infantGrowth`             | Unimplemented | Part of a dataset API                                           |
 | `inprod`                   | Review        |
 | `inprod.bspline`           | Review        |
 | `int2Lfd`                  | Unimplemented |
@@ -98,30 +112,23 @@ We should provide the functionality offered by the R `fda` package. The followin
 | `knots.fd`                 | Implemented   | `knots` attribute in `BSpline` class                           |
 | `lambda2df`                | Unimplemented |
 | `lambda2gcv`               | Unimplemented |
-| `landmark.reg.expData`     | Unimplemented | Part of a dataset API                                           |
 | `landmarkreg`              | Unimplemented | Part of a register API                                          |
 | `lines.fd`                 | Unimplemented | Part of a plotting API                                          |
 | `linmod`                   | Unimplemented | Part of a machine learning API                                  |
-| `lip`                      | Unimplemented | Part of a dataset API                                           |
 | `lmeWinsor`                | Unimplemented |
 | `lmWinsor`                 | Unimplemented |
 | `matplot`                  | Unimplemented | Part of a plotting API                                          |
 | `mean.fd`                  | Implemented   | `mean` method in `FDataBasis` class                             |
-| `melanoma`                 | Unimplemented | Part of a dataset API                                           |
 | `monfn`                    | Unimplemented |
 | `monomial`                 | Implemented   | `_compute_matrix` method overwritten in `Monomial` class        |
 | `monomialpen`              | Implemented   | `penalty` method overwritten in `Monomial` class                |
-| `MontrealTemp`             | Unimplemented | Part of a dataset API                                           |
-| `nondurables`              | Unimplemented | Part of a dataset API                                           |
 | `norder`                   | Implemented   | `order` attribute in `BSpline` class                            |
 | `objAndNames`              | Unnecessary   |
 | `odesolv`                  | Unnecessary   |
-| `onechild`                 | Unimplemented | Part of a dataset API                                           |
 | `pca.fd`                   | Unimplemented |
 | `pda.fd`                   | Unimplemented |
 | `pda.overlay`              | Unimplemented | Part of a plotting API                                          |
 | `phaseplanePlot`           | Unimplemented | Part of a plotting API                                          |
-| `pinch`                    | Unimplemented | Part of a dataset API                                           |
 | `plot.basisfd`             | Implemented   | `plot` method in `Basis` class                                  |
 | `plot.cca.fd`              | Unimplemented | Part of a plotting API                                          |
 | `plot.fd`                  | Implemented   | `plot` method in `FDataBasis` class                             |
@@ -144,14 +151,11 @@ We should provide the functionality offered by the R `fda` package. The followin
 | `project.basis`            | Implemented   | `from_data` factory method of class `FDataBasis`                | 
 | `quadset`                  | Unnecessary   |
 | `readHMD`                  | Unimplemented | Part of a dataset API                                           |
-| `refinery`                 | Unimplemented | Part of a dataset API                                           |
-| `ReginaPrecip`             | Unimplemented | Part of a dataset API                                           |
 | `register.fd`              | Unimplemented | Part of a register API                                          |
 | `register.fd0`             | Unimplemented | Part of a register API                                          |
 | `register.newfd`           | Unimplemented | Part of a register API                                          |
 | `residuals.fRegress`       | Unimplemented | Part of a machine learning API                                  |
 | `sd.fd`                    | Unimplemented |
-| `seabird`                  | Unimplemented | Part of a dataset API                                           |
 | `smooth.basis`             | Review        |
 | `smooth.basisPar`          | Unnecessary   |
 | `smooth.bibasis`           | Unnecessary   | Smoothing should be extended to several dimensions              |
@@ -160,7 +164,6 @@ We should provide the functionality offered by the R `fda` package. The followin
 | `smooth.monotone`          | Unimplemented |
 | `smooth.morph`             | Unimplemented |
 | `smooth.pos`               | Unimplemented |
-| `StatSciChinese`           | Unimplemented | Part of a dataset API                                           |
 | `sum.fd`                   | Unimplemented |
 | `summary.basisfd`          | Unimplemented |
 | `summary.bifd`             | Unnecessary   |
