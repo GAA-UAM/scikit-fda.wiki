@@ -10,24 +10,24 @@ We should provide the functionality offered by the R `fda` package. The followin
 | `Taylor`      | Unimplemented |
 
 # Datasets
-| Dataset              |
-| -------------------- |
-| CanadianWeather      |
-| gait                 |
-| growth               |
-| handwrit             |
-| infantGrowth         |
-| landmark.reg.expData |
-| lip                  |
-| melanoma             |
-| MontrealTemp         |
-| nondurables          |
-| onechild             |
-| pinch                |
-| refinery             |
-| ReginaPrecip         |
-| seabird              |
-| StatSciChinese       |
+| Dataset              | Available |
+| -------------------- | --------- |
+| CanadianWeather      |     ✅    |
+| gait                 |     ❎    |
+| growth               |     ❎    |
+| handwrit             |     ❎    |
+| infantGrowth         |     ❎    |
+| landmark.reg.expData |     ❎    |
+| lip                  |     ❎    |
+| melanoma             |     ❎    |
+| MontrealTemp         |     ❎    |
+| nondurables          |     ❎    |
+| onechild             |     ❎    |
+| pinch                |     ❎    |
+| refinery             |     ❎    |
+| ReginaPrecip         |     ❎    |
+| seabird              |     ❎    |
+| StatSciChinese       |     ❎    |
 
 # Functions
 | Function (`fda`)           | Status        | Function (Python)                                               | Comments                                                      |
