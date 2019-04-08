@@ -83,7 +83,7 @@ We should provide the functionality offered by the R `fda` package. The followin
 | `expon`                    | Unimplemented |
 | `exponentiate.fd`          | Unimplemented |
 | `exponpen`                 | Unimplemented |
-| `fbplot`                   | Unimplemented | Part of a plotting API                                          |
+| `fbplot`                   | Implemented   | `fda.fdata_boxplot.FDataBoxplot`                                |
 | `fd2list`                  | Unnecessary   |
 | `fdaMatlabPath`            | Unnecessary   |
 | `fdlabels`                 | Unimplemented |
