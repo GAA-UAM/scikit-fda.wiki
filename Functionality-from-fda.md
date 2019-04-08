@@ -56,7 +56,7 @@ We should provide the functionality offered by the R `fda` package. The followin
 | `CRAN`                     | Unnecessary   |
 | `create.basis`             | Implemented   | Constructor of an object derived from `Basis`                   |
 | `create.bspline.basis`     | Implemented   | Constructor of `BSpline`                                        |
-| `create.constant.basis`    | Unimplemented | Constructor of `Constant`                                       |
+| `create.constant.basis`    | Implemented   | Constructor of `Constant`                                       |
 | `create.exponential.basis` | Unimplemented |
 | `create.fourier.basis`     | Implemented   | Constructor of `Fourier`                                        |
 | `create.monomial.basis`    | Implemented   | Constructor of `Monomial`                                       |
