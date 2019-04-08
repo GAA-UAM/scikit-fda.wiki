@@ -112,8 +112,8 @@ We should provide the functionality offered by the R `fda` package. The followin
 | `knots.fd`                 | Implemented   | `knots` attribute in `BSpline` class                           |
 | `lambda2df`                | Unimplemented |
 | `lambda2gcv`               | Unimplemented |
-| `landmarkreg`              | Unimplemented | Part of a register API                                          |
-| `lines.fd`                 | Unimplemented | Part of a plotting API                                          |
+| `landmarkreg`              | Implemented   | `fda.registration.landmark_registration`                        |
+| `lines.fd`                 | Implemented   | `plot` method of class `FDataBasis`                             |
 | `linmod`                   | Unimplemented | Part of a machine learning API                                  |
 | `lmeWinsor`                | Unimplemented |
 | `lmWinsor`                 | Unimplemented |
