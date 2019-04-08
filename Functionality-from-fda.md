@@ -6,7 +6,7 @@ We should provide the functionality offered by the R `fda` package. The followin
 | `fd`          | Implemented   | `FDataBasis`
 | `fdPar`       | Unimplemented |
 | `fdSmooth`    | Unimplemented |
-| `Lfd`         | Unimplemented |                                                       | Currently we use a list of coefficients. A class could be better. |
+| `Lfd`         | Implemented   | `Lfd`                                                 | Currently we use a list of coefficients in some cases. |
 | `Taylor`      | Unimplemented |
 
 # Datasets
