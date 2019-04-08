@@ -32,7 +32,7 @@ We should provide the functionality offered by the R `fda` package. The followin
 # Functions
 | Function (`fda`)           | Status        | Function (Python)                                               | Comments                                                      |
 | -------------------------- | ------------- | --------------------------------------------------------------- | ------------------------------------------------------------- |
-| `AmpPhaseDecomp`           | Unimplemented | Part of a register API                                          |
+| `AmpPhaseDecomp`           | Implemented   | `fda.registration.mse_decomposition`                            |
 | `argvalsy.swap`            | Unnecessary   |
 | `arithmetic.basisfd`       | Review        | Overload equality operator                                      |
 | `arithmetic.fd`            | Review        | Overload several operators                                      |
