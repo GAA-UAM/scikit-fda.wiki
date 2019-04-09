@@ -56,7 +56,7 @@ We should provide the functionality offered by the R `fda` package. The followin
 | `bsplinepen`               | ✅     | `penalty` method overwritten in `BSpline` class                 |
 | `bsplineS`                 | ✅     | `_compute_matrix` method overwritten in `BSpline` class         |
 | `cca.fd`                   | 🅾️     |
-| `center.fd`                | 🅾️     |
+| `center.fd`                | 🅾️     | Can be easily implemented using the `mean` method               |
 | `checkDim3`                | 📴     |
 | `checkLogical`             | 📴     |
 | `checkLogicalInteger`      | 📴     |
@@ -77,7 +77,7 @@ We should provide the functionality offered by the R `fda` package. The followin
 | `Data2fd`                  | ✅     | `from_data` factory method of class `FDataBasis`                | Review and replace strings with enums                          |
 | `dateAccessories`          | 📴     |
 | `density.fd`               | 🅾️     |
-| `deriv.fd`                 | 🅿️     |
+| `deriv.fd`                 | 🅾️     |
 | `df.residual.fRegress`     | 🅾️     |
 | `df2lambda`                | 🅾️     |
 | `dirs`                     | 📴     |
@@ -111,7 +111,7 @@ We should provide the functionality offered by the R `fda` package. The followin
 | `getbasisrange`            | ✅     | `domain_range` attribute in `Basis` class                       |
 | `inprod`                   | 🆔     |
 | `inprod.bspline`           | 🆔     |
-| `int2Lfd`                  | 🅾️     |
+| `int2Lfd`                  | ✅     | Constructor of the `Lfd` class                                  |
 | `intensity.fd`             | 🅾️     |
 | `is.basis`                 | 📴     |
 | `is.eqbasis`               | 📴     |
