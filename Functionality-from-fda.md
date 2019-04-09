@@ -163,7 +163,7 @@ We should provide the functionality offered by the R `fda` package. The followin
 | `readHMD`                  | 🅾️     | Part of a dataset API                                           |
 | `register.fd`              | 🅾️     | Part of a register API                                          |
 | `register.fd0`             | ✅     | `fda.registration.shift_registration`                           |
-| `register.newfd`           | ✅     | Can be done with compose                                        |
+| `register.newfd`           | ✅     | Can be done with the `compose` method                           |
 | `residuals.fRegress`       | 🅾️     | Part of a machine learning API                                  |
 | `sd.fd`                    | 🅾️     |
 | `smooth.basis`             | 🆔     |
