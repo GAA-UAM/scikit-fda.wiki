@@ -50,7 +50,7 @@ We should provide the functionality offered by the R `fda` package. The followin
 | `as.fd`                    | 🅿️     | `FDataBasis` constructor                                        | Missing construct from spline objects                          |
 | `as.POSIXct1970`           | 📴     |
 | `axisIntervals`            | 📴     |
-| `basisfd.product`          | 🆔     | Overload of multiplication OR new function                      |
+| `basisfd.product`          | ✅     | `basis_of_product` method of `Basis` objects                    |
 | `bifd`                     | 🅾️     | `FDataBasis` constructor                                        | Missing support for multiple dimensions                        |
 | `bifdPar`                  | 📴     | The functions should accept a list of parameters instead        |
 | `bsplinepen`               | ✅     | `penalty` method overwritten in `BSpline` class                 |
