@@ -1,5 +1,15 @@
 We should provide the functionality offered by the R `fda` package. The following is the list of functionalities provided in the `fda` package, their implementation status and how are they implemented.
 
+# Legend
+| Symbol |   Meaning     |
+| ------ | ------------- |
+|   ✅   | Implemented   |
+|   🅾️   | Unimplemented |
+|   🅿️   | Partial       |
+|   ℹ️   | Review        |
+|   📴   | Unnecessary   |
+
+
 # Classes
 | Class (`fda`) | Status        | Class (Python)                                        | Comments                                                          |
 | ------------- | ------------- | ----------------------------------------------------- | ----------------------------------------------------------------- |
