@@ -16,6 +16,13 @@ We should provide the functionality offered by the R `fda.usc` package. The foll
 
 # Datasets
 | Dataset              | Available |
+| -------------------- | --------- |
+| aemet                | 🅾️        |
+| MCO                  | 🅾️        |
+| phoneme              | ✅        |
+| poblenou             | 🅾️        |
+| tecator              | ✅        |
+
 
 # Functions
 | Function (`fda.usc`)           | Status | Function (Python)                                               | Comments                                                      |
