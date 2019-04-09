@@ -44,8 +44,8 @@ We should provide the functionality offered by the R `fda` package. The followin
 | -------------------------- | ------ | --------------------------------------------------------------- | ------------------------------------------------------------- |
 | `AmpPhaseDecomp`           | ✅     | `fda.registration.mse_decomposition`                            |
 | `argvalsy.swap`            | 📴     |
-| `arithmetic.basisfd`       | 🆔     | Overload equality operator                                      |
-| `arithmetic.fd`            | 🆔     | Overload several operators                                      |
+| `arithmetic.basisfd`       | ✅     | Equality operator for `Basis`                                   |
+| `arithmetic.fd`            | 🅾️     | Overload several operators for `FDataBasis`                     |
 | `as.array3`                | 📴     |
 | `as.fd`                    | 🅿️     | `FDataBasis` constructor                                        | Missing construct from spline objects                          |
 | `as.POSIXct1970`           | 📴     |
