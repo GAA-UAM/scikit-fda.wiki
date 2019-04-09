@@ -11,33 +11,33 @@ We should provide the functionality offered by the R `fda` package. The followin
 
 
 # Classes
-| Class (`fda`) | Status        | Class (Python)                                        | Comments                                                          |
-| ------------- | ------------- | ----------------------------------------------------- | ----------------------------------------------------------------- |
-| `fd`          | Implemented   | `FDataBasis`
-| `fdPar`       | Unimplemented |
-| `fdSmooth`    | Unimplemented |
-| `Lfd`         | Implemented   | `Lfd`                                                 | Currently we use a list of coefficients in some cases. |
-| `Taylor`      | Unimplemented |
+| Class (`fda`) | Status | Class (Python)                                        | Comments                                                          |
+| ------------- | ------ | ----------------------------------------------------- | ----------------------------------------------------------------- |
+| `fd`          | ✅     | `FDataBasis`
+| `fdPar`       | 🅾️     |
+| `fdSmooth`    | 🅾️     |
+| `Lfd`         | ✅     | `Lfd`                                                 | Currently we use a list of coefficients in some cases. |
+| `Taylor`      | 🅾️     |
 
 # Datasets
 | Dataset              | Available |
 | -------------------- | --------- |
 | CanadianWeather      |     ✅    |
-| gait                 |     ❎    |
-| growth               |     ❎    |
-| handwrit             |     ❎    |
-| infantGrowth         |     ❎    |
-| landmark.reg.expData |     ❎    |
-| lip                  |     ❎    |
-| melanoma             |     ❎    |
-| MontrealTemp         |     ❎    |
-| nondurables          |     ❎    |
-| onechild             |     ❎    |
-| pinch                |     ❎    |
-| refinery             |     ❎    |
-| ReginaPrecip         |     ❎    |
-| seabird              |     ❎    |
-| StatSciChinese       |     ❎    |
+| gait                 |     🅾️    |
+| growth               |     🅾️    |
+| handwrit             |     🅾️    |
+| infantGrowth         |     🅾️    |
+| landmark.reg.expData |     🅾️    |
+| lip                  |     🅾️    |
+| melanoma             |     🅾️    |
+| MontrealTemp         |     🅾️    |
+| nondurables          |     🅾️    |
+| onechild             |     🅾️    |
+| pinch                |     🅾️    |
+| refinery             |     🅾️    |
+| ReginaPrecip         |     🅾️    |
+| seabird              |     🅾️    |
+| StatSciChinese       |     🅾️    |
 
 # Functions
 | Function (`fda`)           | Status        | Function (Python)                                               | Comments                                                      |
