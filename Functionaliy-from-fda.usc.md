@@ -13,3 +13,10 @@ We should provide the functionality offered by the R `fda.usc` package. The foll
 # Classes
 | Class (`fda.usc`) | Status | Class (Python)                                        | Comments                                                          |
 | ----------------- | ------ | ----------------------------------------------------- | ----------------------------------------------------------------- |
+
+# Datasets
+| Dataset              | Available |
+
+# Functions
+| Function (`fda.usc`)           | Status | Function (Python)                                               | Comments                                                      |
+| ------------------------------ | ------ | --------------------------------------------------------------- | ------------------------------------------------------------- |
