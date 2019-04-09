@@ -127,7 +127,7 @@ We should provide the functionality offered by the R `fda` package. The followin
 | `linmod`                   | 🅾️     | Part of a machine learning API                                  |
 | `lmeWinsor`                | 🅾️     |
 | `lmWinsor`                 | 🅾️     |
-| `matplot`                  | 🅾️     | Part of a plotting API                                          |
+| `matplot`                  | 📴     | It does not seem to use functional data at all                  |
 | `mean.fd`                  | ✅     | `mean` method in `FDataBasis` class                             |
 | `monfn`                    | 🅾️     |
 | `monomial`                 | ✅     | `_compute_matrix` method overwritten in `Monomial` class        |
