@@ -6,7 +6,7 @@ We should provide the functionality offered by the R `fda` package. The followin
 |   ✅   | Implemented   |
 |   🅾️   | Unimplemented |
 |   🅿️   | Partial       |
-|   ℹ️   | Review        |
+|   🆔   | Review        |
 |   📴   | Unnecessary   |
 
 
