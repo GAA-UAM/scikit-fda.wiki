@@ -162,7 +162,7 @@ We should provide the functionality offered by the R `fda` package. The followin
 | `quadset`                  | 📴     |
 | `readHMD`                  | 🅾️     | Part of a dataset API                                           |
 | `register.fd`              | 🅾️     | Part of a register API                                          |
-| `register.fd0`             | 🅾️     | Part of a register API                                          |
+| `register.fd0`             | ✅     | `fda.registration.shift_registration`                           |
 | `register.newfd`           | 🅾️     | Part of a register API                                          |
 | `residuals.fRegress`       | 🅾️     | Part of a machine learning API                                  |
 | `sd.fd`                    | 🅾️     |
