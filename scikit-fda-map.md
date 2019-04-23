@@ -13,9 +13,11 @@ custom_mark10
     skfda -> classification
     skfda -> "dimensionality reduction"
 
-    types -> "dense (FDatagrid)" [style=filled,color=lightgrey]
+    "dense (FDatagrid)" [style=filled,color=lightgrey]
+    types -> "dense (FDatagrid)"
     types -> "irregularly sampled"
-    types -> "basis (FDataBasis)" [style=filled,color=lightgrey]
+    "basis (FDataBasis)" [style=filled,color=lightgrey]
+    types -> "basis (FDataBasis)"
   }
 custom_mark10
 </details>
