@@ -1,4 +1,5 @@
 Map of the status of the features in scikit-fda:
+
 ![Alt text](https://g.gravizo.com/source/custom_map?https%3A%2F%2Fgithub.com%2FGAA-UAM%2Ffda%2Fwiki%2Fscikit-fda-map)
 <details> 
 <summary></summary>
