@@ -59,7 +59,38 @@ We should provide the functionality offered by the R `fda.usc` package. The foll
 | `dfv.test`                     |
 | `dis.cos.cor`                  |
 | `fda.usc.internal`             |
-
+| `fdata.bootstrap`              |
+| `fdata.cen`                    |
+| `fdata.deriv`                  |
+| `fdata.methods`                |
+| `fdata2fd`                     |
+| `fdata2pc`                     |
+| `fdata2pls`                    |
+| `FDR`                          |
+| `flm.Ftest`                    |
+| `flm.test`                     |
+| `fregre.basis`                 |
+| `fregre.basis.cv`              |
+| `fregre.basis.fr`              |
+| `fregre.bootstrap`             |
+| `fregre.gkam`                  |
+| `fregre.glm`                   |
+| `fregre.gls`                   |
+| `fregre.gsam`                  |
+| `fregre.gsam.vs`               |
+| `fregre.igls`                  |
+| `fregre.lm`                    |
+| `fregre.np`                    |
+| `fregre.np.cv`                 |
+| `fregre.pc`                    |
+| `fregre.pc.cv`                 |
+| `fregre.plm`                   |
+| `fregre.pls`                   |
+| `fregre.pls.cv`                |
+| `fregre.ppc`                   |
+| `fregre.ppc.cv`                |
+| `fregre.ppls`                  |
+| `fregre.ppls.cv`               |
 | `func.mean`                    |
 | `func.med.FM`                  |
 | `func.med.mode`                |
@@ -77,14 +108,11 @@ We should provide the functionality offered by the R `fda.usc` package. The foll
 | `func.trimvar.RPD`             |
 | `func.trimvar.RT`              |
 | `func.var`                     |
-| `fdata.bootstrap`              |
-| `fdata.cen`                    |
-| `fdata.deriv`                  |
-| `fdata.methods`                |
-| `fdata2fd`                     |
-| `fdata2pc`                     |
-| `fdata2pls`                    |
-| `FDR`                          |
+| `GCCV.S`                       |
+| `GCV.S`                        |
+
+
+
 
 | `mdepth.LD`                    |
 | `mdepth.MhD`                   |
