@@ -1,9 +1,9 @@
 Map of the status of the features in scikit-fda:
 
-![Alt text](https://g.gravizo.com/source/custom_map?https%3A%2F%2Fgithub.com%2FGAA-UAM%2Ffda%2Fwiki%2Fscikit-fda-map)
+![Alt text](https://g.gravizo.com/source/custom_mark10?https%3A%2F%2Fgithub.com%2FGAA-UAM%2Ffda%2Fwiki%2Fscikit-fda-map)
 <details> 
 <summary></summary>
-custom_map
+custom_mark10
   digraph G {
     size ="4,4";
     main [shape=box];
@@ -19,5 +19,5 @@ custom_map
     node [shape=box,style=filled,color=".7 .3 1.0"];
     execute -> compare;
   }
-custom_map
+custom_mark10
 </details>
