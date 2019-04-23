@@ -1,1 +1,22 @@
 Map of the status of the features in scikit-fda:
+![Alt text](https://g.gravizo.com/source/custom_map?https%3A%2F%2Fgithub.com%2FGAA-UAM%2Ffda%2Fwiki%2Fscikit-fda-map)
+<details> 
+<summary></summary>
+custom_map
+  digraph G {
+    size ="4,4";
+    main [shape=box];
+    main -> parse [weight=8];
+    parse -> execute;
+    main -> init [style=dotted];
+    main -> cleanup;
+    execute -> { make_string; printf};
+    init -> make_string;
+    edge [color=red];
+    main -> printf [style=bold,label="100 times"];
+    make_string [label="make a string"];
+    node [shape=box,style=filled,color=".7 .3 1.0"];
+    execute -> compare;
+  }
+custom_map
+</details>
