@@ -5,19 +5,17 @@ Map of the status of the features in scikit-fda:
 <summary></summary>
 custom_mark10
   digraph G {
-    size ="4,4";
-    main [shape=box];
-    main -> parse [weight=8];
-    parse -> execute;
-    main -> init [style=dotted];
-    main -> cleanup;
-    execute -> { make_string; printf};
-    init -> make_string;
-    edge [color=red];
-    main -> printf [style=bold,label="100 times"];
-    make_string [label="make a string"];
-    node [shape=box,style=filled,color=".7 .3 1.0"];
-    execute -> compare;
+    skfda -> types
+    skfda -> datasets
+    skfda -> registering
+    skfda -> clustering
+    skfda -> regression
+    skfda -> classification
+    skfda -> "dimensionality reduction"
+
+    types -> "dense (FDatagrid)" [style=filled,color=lightgrey]
+    types -> "irregularly sampled"
+    types -> "basis (FDataBasis)" [style=filled,color=lightgrey]
   }
 custom_mark10
 </details>
