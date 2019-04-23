@@ -13,7 +13,10 @@ We should provide the functionality offered by the R `fda.usc` package. The foll
 # Classes
 | Class (`fda.usc`) | Status | Class (Python)                                        | Comments                                                          |
 | ----------------- | ------ | ----------------------------------------------------- | ----------------------------------------------------------------- |
+| `AKer`            |
 | `fdata`           |
+| `IKer`            |
+| `Ker`             |
 
 # Datasets
 | Dataset              | Available |
@@ -110,13 +113,45 @@ We should provide the functionality offered by the R `fda.usc` package. The foll
 | `func.var`                     |
 | `GCCV.S`                       |
 | `GCV.S`                        |
-
-
-
-
+| `gridfdata`                    |
+| `h.default`                    |
+| `influence.quan`               |
+| `influnce.fdata`               |
+| `inprod.fdata`                 |
+| `int.simpson`                  |
+| `kmeans.fd`                    |
+| `LMCD.select`                  |
 | `mdepth.LD`                    |
 | `mdepth.MhD`                   |
 | `mdepth.RP`                    |
 | `mdepth.SD`                    |
 | `mdepth.SH`                    |
 | `mdepth.TD`                    |
+| `metric.dist`                  |
+| `metric.hausdorff`             |
+| `metric.kl`                    |
+| `metric.lp`                    |
+| `min.basis`                    |
+| `min.np`                       |
+| `na.omit.fdata`                |
+| `norm.fdata`                   |
+| `order.fdata`                  |
+| `outliers.depth.pond`          |
+| `outliers.depth.trim`          |
+| `outliers.lrt`                 |
+| `outliers.thres.lrt`           |
+| `P.penalty`                    |
+| `PCvM.statistic`               |
+| `plot.fdata`                   |
+| `predict.classif`              |
+| `predict.classif.DD`           |
+| `predict.fregre.fd`            |
+| `predict.fregre.GAM`           |
+| `predict.fregre.gls`           |
+| `predict.functional.response`  |
+| `r.ou`                         |
+| `rcombfdata`                   |
+| `rdir.pc`                      |
+| `rp.flm.statistic`             |
+| `rp.flm.test`                  |
+| `rproc2fdata`                  |
