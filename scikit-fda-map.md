@@ -80,7 +80,7 @@ custom_mark10
 
     Lp [style=filled,color=lightgrey,URL="https://fda.readthedocs.io/en/latest/modules/autosummary/skfda.metrics.lp_distance.html#skfda.metrics.lp_distance"]
     metrics -> Lp
-    Linf [label="L&infin;"]
+    Linf [label="L∞"]
     metrics -> Linf
 
     outliers -> "MS plot"
