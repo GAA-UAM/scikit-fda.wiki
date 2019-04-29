@@ -15,10 +15,10 @@ custom_mark10
     skfda -> visualization
     skfda -> depth
 
-    dense [style=filled,color=lightgrey,label="dense",URL="https://fda.readthedocs.io/en/latest/modules/autosummary/skfda.grid.FDataGrid.html#skfda.grid.FDataGrid"]
+    dense [style=filled,color=lightgrey,URL="https://fda.readthedocs.io/en/latest/modules/autosummary/skfda.grid.FDataGrid.html#skfda.grid.FDataGrid"]
     types -> dense
     types -> "irregularly sampled"
-    basis [style=filled,color=lightgrey,label="basis (FDataBasis)"]
+    basis [style=filled,color=lightgrey,URL="https://fda.readthedocs.io/en/latest/modules/autosummary/skfda.FDataBasis.html#skfda.FDataBasis"]
     types -> basis
 
     preprocessing -> derivatives
@@ -26,27 +26,27 @@ custom_mark10
     derivatives -> "symmetric difference"
 
     preprocessing -> registration
-    "shift registration" [style=filled,color=lightgrey,label="shift (shift_registration)"]
+    "shift registration" [style=filled,color=lightgrey,URL="https://fda.readthedocs.io/en/latest/modules/autosummary/skfda.registration.shift_registration.html#skfda.registration.shift_registration"]
     registration -> "shift registration"
-    "landmark shift" [style=filled,color=lightgrey,label="landmark shift (landmark_shift)"]
+    "landmark shift" [style=filled,color=lightgrey,URL="https://fda.readthedocs.io/en/latest/modules/autosummary/skfda.registration.landmark_shift.html#skfda.registration.landmark_shift"]
     registration -> "landmark shift"
-    "landmark registration" [style=filled,color=lightgrey,label="landmark (landmark_registration)"]
+    "landmark registration" [style=filled,color=lightgrey,URL="https://fda.readthedocs.io/en/latest/modules/autosummary/skfda.registration.landmark_registration.html#skfda.registration.landmark_registration"]
     registration -> "landmark registration"
-    "elastic registration" [style=filled,color=lightgrey,label="elastic (elastic_registration)"]
+    "elastic registration" [style=filled,color=lightgrey,URL="https://fda.readthedocs.io/en/latest/modules/autosummary/skfda.registration.elastic_registration.html#skfda.registration.elastic_registration"]
     registration -> "elastic registration"
-    "MSE decomposition" [style=filled,color=lightgrey,label="MSE decomposition (mse_decomposition)"]
+    "MSE decomposition" [style=filled,color=lightgrey,URL="https://fda.readthedocs.io/en/latest/modules/autosummary/skfda.registration.mse_decomposition.html#skfda.registration.mse_decomposition"]
     registration -> "MSE decomposition"
 
-    FM [style=filled,color=lightgrey,label="FM (fraiman_muniz_depth)"]
+    FM [style=filled,color=lightgrey,URL="https://fda.readthedocs.io/en/latest/modules/autosummary/skfda.depth_measures.fraiman_muniz_depth.html#skfda.depth_measures.fraiman_muniz_depth"]
     depth -> FM
-    BD [style=filled,color=lightgrey,label="BD (band_depth)"]
+    BD [style=filled,color=lightgrey,URL="https://fda.readthedocs.io/en/latest/modules/autosummary/skfda.depth_measures.band_depth.html#skfda.depth_measures.band_depth"]
     depth -> BD
-    MBD [style=filled,color=lightgrey,label="MBD (modified_band_depth)"]
+    MBD [style=filled,color=lightgrey,URL="https://fda.readthedocs.io/en/latest/modules/autosummary/skfda.depth_measures.modified_band_depth.html#skfda.depth_measures.modified_band_depth"]
     depth -> MBD
     depth -> "h-mode"
     depth -> "random projections"
     depth -> median
-    boxplot [style=filled,color=lightgrey,label="boxplot (Boxplot)"]
+    boxplot [style=filled,color=lightgrey,URL="https://fda.readthedocs.io/en/latest/modules/fdata_boxplot.html"]
     depth -> boxplot
     depth -> "depth outliers"
     depth -> "DD plot"
