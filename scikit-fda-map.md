@@ -55,6 +55,7 @@ custom_mark10
     registration -> "MSE decomposition"
 
     preprocessing -> smoothing
+    smoothing -> kernel
 
     FM [style=filled,color=lightgrey,URL="https://fda.readthedocs.io/en/latest/modules/autosummary/skfda.depth_measures.fraiman_muniz_depth.html#skfda.depth_measures.fraiman_muniz_depth"]
     depth -> FM
@@ -92,6 +93,7 @@ custom_mark10
     outliers -> "MS plot"
     outliers -> outliergram
 
+    visualization -> graphs
     visualization -> boxplot
     visualization -> "DD plot"
     visualization -> "MS plot"
@@ -106,7 +108,8 @@ custom_mark10
 
     intervals -> bootstrap
 
-    tests -> mean
+    meanTest [label="mean"]
+    tests -> meanTest
     tests -> ANOVA
     tests -> homogeneity
 
@@ -126,6 +129,7 @@ custom_mark10
 
     KnnClass [label="K-nn"]
     classification -> KnnClass
+    classification -> centroid
   }
 custom_mark10
 </details>
