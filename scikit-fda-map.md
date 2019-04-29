@@ -26,16 +26,33 @@ custom_mark10
     derivatives -> "symmetric difference"
 
     preprocessing -> registration
-    "shift registration" [style=filled,color=lightgrey,label="shift registration (shift_registration)"]
+    "shift registration" [style=filled,color=lightgrey,label="shift (shift_registration)"]
     registration -> "shift registration"
     "landmark shift" [style=filled,color=lightgrey,label="landmark shift (landmark_shift)"]
     registration -> "landmark shift"
-    "landmark registration" [style=filled,color=lightgrey,label="landmark registration (landmark_registration)"]
+    "landmark registration" [style=filled,color=lightgrey,label="landmark (landmark_registration)"]
     registration -> "landmark registration"
-    "elastic registration" [style=filled,color=lightgrey,label="elastic registration (elastic_registration)"]
+    "elastic registration" [style=filled,color=lightgrey,label="elastic (elastic_registration)"]
     registration -> "elastic registration"
     "MSE decomposition" [style=filled,color=lightgrey,label="MSE decomposition (mse_decomposition)"]
     registration -> "MSE decomposition"
+
+    FM [style=filled,color=lightgrey,label="FM (fraiman_muniz_depth)"]
+    depth -> FM
+    BD [style=filled,color=lightgrey,label="BD (band_depth)"]
+    depth -> BD
+    MBD [style=filled,color=lightgrey,label="MBD (modified_band_depth)"]
+    depth -> MBD
+    depth -> "h-mode"
+    depth -> "random projections"
+    depth -> median
+    boxplot [style=filled,color=lightgrey,label="boxplot (Boxplot)"]
+    depth -> boxplot
+    depth -> "depth outliers"
+    depth -> "DD plot"
+
+    visualization -> boxplot
+    visualization -> "DD plot"
   }
 custom_mark10
 </details>
