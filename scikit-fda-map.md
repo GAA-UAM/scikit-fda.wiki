@@ -6,18 +6,36 @@ Map of the status of the features in scikit-fda:
 custom_mark10
   digraph G {
     skfda -> types
+    skfda -> preprocessing
     skfda -> datasets
-    skfda -> registering
     skfda -> clustering
     skfda -> regression
     skfda -> classification
     skfda -> "dimensionality reduction"
+    skfda -> visualization
+    skfda -> depth
 
-    "dense (FDatagrid)" [style=filled,color=lightgrey]
-    types -> "dense (FDatagrid)"
+    dense [style=filled,color=lightgrey,label="dense (FDatagrid)"]
+    types -> dense
     types -> "irregularly sampled"
-    "basis (FDataBasis)" [style=filled,color=lightgrey]
-    types -> "basis (FDataBasis)"
+    basis [style=filled,color=lightgrey,label="basis (FDataBasis)"]
+    types -> basis
+
+    preprocessing -> derivatives
+    "symmetric difference" [style=filled,color=lightgrey,label="symmetric difference (derivative method, 1d)"]
+    derivatives -> "symmetric difference"
+
+    preprocessing -> registration
+    "shift registration" [style=filled,color=lightgrey,label="shift registration (shift_registration)"]
+    registration -> "shift registration"
+    "landmark shift" [style=filled,color=lightgrey,label="landmark shift (landmark_shift)"]
+    registration -> "landmark shift"
+    "landmark registration" [style=filled,color=lightgrey,label="landmark registration (landmark_registration)"]
+    registration -> "landmark registration"
+    "elastic registration" [style=filled,color=lightgrey,label="elastic registration (elastic_registration)"]
+    registration -> "elastic registration"
+    "MSE decomposition" [style=filled,color=lightgrey,label="MSE decomposition (mse_decomposition)"]
+    registration -> "MSE decomposition"
   }
 custom_mark10
 </details>
