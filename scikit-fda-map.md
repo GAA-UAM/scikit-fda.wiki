@@ -15,7 +15,7 @@ custom_mark10
     skfda -> visualization
     skfda -> depth
 
-    dense [style=filled,color=lightgrey,label="dense (FDatagrid)"]
+    dense [style=filled,color=lightgrey,label="dense",URL="https://fda.readthedocs.io/en/latest/modules/autosummary/skfda.grid.FDataGrid.html#skfda.grid.FDataGrid"]
     types -> dense
     types -> "irregularly sampled"
     basis [style=filled,color=lightgrey,label="basis (FDataBasis)"]
