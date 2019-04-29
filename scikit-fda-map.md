@@ -14,12 +14,23 @@ custom_mark10
     skfda -> "dimensionality reduction"
     skfda -> visualization
     skfda -> depth
+    skfda -> metrics
+    skfda -> outliers
 
     dense [style=filled,color=lightgrey,URL="https://fda.readthedocs.io/en/latest/modules/autosummary/skfda.grid.FDataGrid.html#skfda.grid.FDataGrid"]
     types -> dense
-    types -> "irregularly sampled"
+    types -> incomplete
+    incomplete -> sparse
+    incomplete -> longitudinal
     basis [style=filled,color=lightgrey,URL="https://fda.readthedocs.io/en/latest/modules/autosummary/skfda.FDataBasis.html#skfda.FDataBasis"]
     types -> basis
+    Fourier [style=filled,color=lightgrey,URL="https://fda.readthedocs.io/en/latest/modules/autosummary/skfda.basis.Fourier.html#skfda.basis.Fourier"]
+    basis -> Fourier
+    BSpline [style=filled,color=lightgrey,URL="https://fda.readthedocs.io/en/latest/modules/autosummary/skfda.basis.BSpline.html#skfda.basis.BSpline"]
+    basis -> BSpline
+    monomial [style=filled,color=lightgrey,URL="https://fda.readthedocs.io/en/latest/modules/autosummary/skfda.basis.Monomial.html#skfda.basis.Monomial"]
+    basis -> monomial
+    basis -> wavelet
 
     preprocessing -> derivatives
     "symmetric difference" [style=filled,color=lightgrey,label="symmetric difference (derivative method, 1d)"]
@@ -37,6 +48,8 @@ custom_mark10
     "MSE decomposition" [style=filled,color=lightgrey,URL="https://fda.readthedocs.io/en/latest/modules/autosummary/skfda.registration.mse_decomposition.html#skfda.registration.mse_decomposition"]
     registration -> "MSE decomposition"
 
+    preprocessing -> smoothing
+
     FM [style=filled,color=lightgrey,URL="https://fda.readthedocs.io/en/latest/modules/autosummary/skfda.depth_measures.fraiman_muniz_depth.html#skfda.depth_measures.fraiman_muniz_depth"]
     depth -> FM
     BD [style=filled,color=lightgrey,URL="https://fda.readthedocs.io/en/latest/modules/autosummary/skfda.depth_measures.band_depth.html#skfda.depth_measures.band_depth"]
@@ -51,9 +64,6 @@ custom_mark10
     depth -> "depth outliers"
     depth -> "DD plot"
 
-    visualization -> boxplot
-    visualization -> "DD plot"
-
     "dimensionality reduction" -> projection
     "dimensionality reduction" -> "variable selection"
     
@@ -67,6 +77,19 @@ custom_mark10
     "variable selection" -> wrapper
     wrapper -> Fwd
     wrapper -> Bwd
+
+    Lp [style=filled,color=lightgrey,URL="https://fda.readthedocs.io/en/latest/modules/autosummary/skfda.metrics.lp_distance.html#skfda.metrics.lp_distance"]
+    metrics -> Lp
+    Linf [label="L&infin;"]
+    metrics -> Linf
+
+    outliers -> "MS plot"
+    outliers -> outliergram
+
+    visualization -> boxplot
+    visualization -> "DD plot"
+    visualization -> "MS plot"
+    visualization -> outliergram
   }
 custom_mark10
 </details>
