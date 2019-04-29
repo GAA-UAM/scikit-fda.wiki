@@ -53,6 +53,20 @@ custom_mark10
 
     visualization -> boxplot
     visualization -> "DD plot"
+
+    "dimensionality reduction" -> projection
+    "dimensionality reduction" -> "variable selection"
+    
+    projection -> FPCA
+    projection -> FPLS
+
+    "variable selection" -> RKHS
+    "variable selection" -> MH
+    "variable selection" -> RMH
+    "variable selection" -> mRMR
+    "variable selection" -> wrapper
+    wrapper -> Fwd
+    wrapper -> Bwd
   }
 custom_mark10
 </details>
