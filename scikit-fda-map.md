@@ -16,6 +16,12 @@ custom_mark10
     skfda -> depth
     skfda -> metrics
     skfda -> outliers
+    skfda -> stats
+    skfda -> intervals
+    skfda -> tests
+    skfda -> "time series"
+    skfda -> multivariate
+    skfda -> "space temporal"
 
     dense [style=filled,color=lightgrey,URL="https://fda.readthedocs.io/en/latest/modules/autosummary/skfda.grid.FDataGrid.html#skfda.grid.FDataGrid"]
     types -> dense
@@ -90,6 +96,36 @@ custom_mark10
     visualization -> "DD plot"
     visualization -> "MS plot"
     visualization -> outliergram
+
+    stats -> mean
+    stats -> median
+    stats -> std
+    stats -> gmean
+    stats -> trimmed
+    stats -> robust
+
+    intervals -> bootstrap
+
+    tests -> mean
+    tests -> ANOVA
+    tests -> homogeneity
+
+    clustering -> "K-means"
+    clustering -> "Fuzzy K-means"
+    clustering -> hierarchical
+
+    regression -> linear
+    regression -> nonparametric
+    regression -> GLM
+    regression -> PCA
+    regression -> PLS
+    regression -> logistic
+    regression -> penalized
+    KnnRegression [label="K-nn"]
+    regression -> KnnRegression
+
+    KnnClass [label="K-nn"]
+    classification -> KnnClass
   }
 custom_mark10
 </details>
