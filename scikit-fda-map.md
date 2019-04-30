@@ -4,6 +4,7 @@ Map of the status of the features in scikit-fda:
 <details> 
 <summary></summary>
 custom_mark10
+
   digraph G {
     skfda -> types
     skfda -> preprocessing
@@ -131,5 +132,6 @@ custom_mark10
     classification -> KnnClass
     classification -> centroid
   }
+
 custom_mark10
 </details>
