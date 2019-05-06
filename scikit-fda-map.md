@@ -9,17 +9,9 @@ custom_mark10
     skfda -> types
     skfda -> preprocessing
     skfda -> datasets
-    skfda -> clustering
-    skfda -> regression
-    skfda -> classification
-    skfda -> "dimensionality reduction"
-    skfda -> visualization
-    skfda -> depth
-    skfda -> metrics
-    skfda -> outliers
-    skfda -> stats
-    skfda -> intervals
-    skfda -> tests
+    skfda -> ml
+    skfda -> exploratory
+    skfda -> inference
     skfda -> "time series"
     skfda -> multivariate
     skfda -> "space temporal"
@@ -57,6 +49,13 @@ custom_mark10
 
     preprocessing -> smoothing
     smoothing -> kernel
+
+    exploratory -> "dimensionality reduction"
+    exploratory -> visualization
+    exploratory -> depth
+    exploratory -> metrics
+    exploratory -> outliers
+    exploratory -> stats
 
     FM [style=filled,color=lightgrey,URL="https://fda.readthedocs.io/en/latest/modules/autosummary/skfda.depth_measures.fraiman_muniz_depth.html#skfda.depth_measures.fraiman_muniz_depth"]
     depth -> FM
@@ -107,12 +106,19 @@ custom_mark10
     stats -> trimmed
     stats -> robust
 
+    inference -> intervals
+    inference -> tests
+
     intervals -> bootstrap
 
     meanTest [label="mean"]
     tests -> meanTest
     tests -> ANOVA
     tests -> homogeneity
+    
+    ml -> clustering
+    ml -> regression
+    ml -> classification
 
     clustering -> "K-means"
     clustering -> "Fuzzy K-means"
