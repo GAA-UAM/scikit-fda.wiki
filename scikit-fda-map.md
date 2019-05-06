@@ -6,7 +6,7 @@ Map of the status of the features in scikit-fda:
 custom_mark10
 
   digraph G {
-    skfda -> types
+    skfda -> representation
     skfda -> preprocessing
     skfda -> datasets
     skfda -> ml
@@ -17,12 +17,12 @@ custom_mark10
     skfda -> "space temporal"
 
     dense [style=filled,color=lightgrey,URL="https://fda.readthedocs.io/en/latest/modules/autosummary/skfda.grid.FDataGrid.html#skfda.grid.FDataGrid"]
-    types -> dense
-    types -> incomplete
+    representation -> dense
+    representation -> incomplete
     incomplete -> sparse
     incomplete -> longitudinal
     basis [style=filled,color=lightgrey,URL="https://fda.readthedocs.io/en/latest/modules/autosummary/skfda.FDataBasis.html#skfda.FDataBasis"]
-    types -> basis
+    representation -> basis
     Fourier [style=filled,color=lightgrey,URL="https://fda.readthedocs.io/en/latest/modules/autosummary/skfda.basis.Fourier.html#skfda.basis.Fourier"]
     basis -> Fourier
     BSpline [style=filled,color=lightgrey,URL="https://fda.readthedocs.io/en/latest/modules/autosummary/skfda.basis.BSpline.html#skfda.basis.BSpline"]
@@ -141,3 +141,38 @@ custom_mark10
 
 custom_mark10
 </details>
+
+The map is also being done as an Euler diagram:
+![Alt text](https://g.gravizo.com/source/svg/euler?https%3A%2F%2Fraw.githubusercontent.com%2Fwiki%2FGAA-UAM%2Ffda%2Fscikit-fda-map.md)
+<details> 
+<summary></summary>
+euler
+ digraph G {
+   subgraph sklearn {
+     style=rounded
+     label="scikit-learn";
+     subgraph representation {
+       style=rounded
+       label="inferencerepresentation";
+     }
+     subgraph prinferenceeprocessing {
+       style=rounded
+       label="preprocessing";
+     }
+     subgraph exploratory {
+       style=rounded
+       label="exploratory";
+     }
+     subgraph inference {
+       style=rounded
+       label="inference";
+     }
+     subgraph ml {
+       style=rounded
+       label="machine learning";
+     }
+   }
+ }
+euler
+</details>
+
