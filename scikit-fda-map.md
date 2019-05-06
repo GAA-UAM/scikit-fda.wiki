@@ -143,61 +143,73 @@ custom_mark10
 </details>
 
 The map is also being done as an Euler diagram:
-![Alt text](https://g.gravizo.com/source/svg/euler?https%3A%2F%2Fraw.githubusercontent.com%2Fwiki%2FGAA-UAM%2Ffda%2Fscikit-fda-map.md)
+![Alt text](https://g.gravizo.com/source/svg/euler_all?https%3A%2F%2Fraw.githubusercontent.com%2Fwiki%2FGAA-UAM%2Ffda%2Fscikit-fda-map.md)
 <details> 
 <summary></summary>
-euler
+euler_all
  digraph G {
      
    subgraph cluster_sklearn {
-     rankdir="LR"
        
      style=rounded
      label="scikit-learn";
-     subgraph cluster_representation {
-       style=rounded
-       label="representation";
+     
+     subgraph cluster_top {
+         style=invis
        
-       dense[shape=box,style=rounded]
-       incomplete[shape=box,style=rounded]
-       basis[shape=box,style=rounded]
+         subgraph cluster_exploratory {
+           style=rounded
+           label="exploratory";
+           
+           outliers[shape=box,style=rounded]
+           dimensionality[shape=box,style=rounded,label="dimensionality reduction"]
+           depth[shape=box,style=rounded]
+           visualization[shape=box,style=rounded]
+           statistics[shape=box,style=rounded]
+         }
+         subgraph cluster_representation {
+           style="rounded"
+           label="representation";
+           
+           basis[shape=box,style="rounded"]
+           incomplete[shape=box,style="rounded"]
+           dense[shape=box,style="rounded"]
+         }
      }
-     subgraph cluster_preprocessing {
-       style=rounded
-       label="preprocessing";
-       
-       derivatives[shape=box,style=rounded]
-       distances[shape=box,style=rounded]
-       registration[shape=box,style=rounded]
-       smoothing[shape=box,style=rounded]
+     
+     subgraph cluster_bottom {
+         style=invis
+         
+
+         subgraph cluster_ml {
+           style=rounded
+           label="machine learning";
+           
+           clustering[shape=box,style=rounded]
+           classification[shape=box,style=rounded]
+           regression[shape=box,style=rounded]
+         }
+         subgraph cluster_inference {
+           style=rounded
+           label="inference";
+           
+           intervals[shape=box,style=rounded]
+           tests[shape=box,style=rounded]
+         }
+         subgraph cluster_preprocessing {
+           style=rounded
+           label="preprocessing";
+           
+           derivatives[shape=box,style=rounded]
+           distances[shape=box,style=rounded]
+           registration[shape=box,style=rounded]
+           smoothing[shape=box,style=rounded]
+         }
      }
-     subgraph cluster_exploratory {
-       style=rounded
-       label="exploratory";
-       
-       stats[shape=box,style=rounded]
-       visualization[shape=box,style=rounded]
-       depth[shape=box,style=rounded]
-       dimensionality[shape=box,style=rounded,label="dimensionality reduction"]
-       outliers[shape=box,style=rounded]
-     }
-     subgraph cluster_inference {
-       style=rounded
-       label="inference";
-       
-       intervals[shape=box,style=rounded]
-       tests[shape=box,style=rounded]
-     }
-     subgraph cluster_ml {
-       style=rounded
-       label="machine learning";
-       
-       clustering[shape=box,style=rounded]
-       classification[shape=box,style=rounded]
-       regression[shape=box,style=rounded]
-     }
+     
+     dense -> smoothing[style = invis]
    }
  }
-euler
+euler_all
 </details>
 
