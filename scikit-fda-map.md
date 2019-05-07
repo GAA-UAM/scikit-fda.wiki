@@ -147,15 +147,17 @@ The map is also being done as an Euler diagram:
 <details> 
 <summary></summary>
 euler_all
- digraph G {
+digraph G {
      
    subgraph cluster_skfda {
        
      style=rounded
      label="scikit-fda";
+     fontsize = 40;
      
      subgraph cluster_top {
          style=invis
+         fontsize = 20;
        
          subgraph cluster_exploratory {
            style=rounded
@@ -179,7 +181,7 @@ euler_all
      
      subgraph cluster_bottom {
          style=invis
-         
+         fontsize = 20;
 
          subgraph cluster_ml {
            style=rounded
