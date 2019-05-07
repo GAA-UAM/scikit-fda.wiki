@@ -149,10 +149,10 @@ The map is also being done as an Euler diagram:
 euler_all
  digraph G {
      
-   subgraph cluster_sklearn {
+   subgraph cluster_skfda {
        
      style=rounded
-     label="scikit-learn";
+     label="scikit-fda";
      
      subgraph cluster_top {
          style=invis
