@@ -1,4 +1,7 @@
 Integration guide with the code editor Visual Studio Code.
+
+`pip install wemake-python-styleguide`
+
 ```js
 {
     "python.linting.enabled": true,
