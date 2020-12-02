@@ -1,6 +1,7 @@
 Integration guide with the code editor Visual Studio Code.
-
+`conda activate`
 `pip install wemake-python-styleguide`
+`which flake8`
 
 ```js
 {
