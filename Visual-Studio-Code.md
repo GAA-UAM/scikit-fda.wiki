@@ -1,0 +1,1 @@
+Integration guide with the code editor Visual Studio Code.
