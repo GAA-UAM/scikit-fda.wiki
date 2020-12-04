@@ -1,6 +1,6 @@
 ## This is a guide to setup WPS linter in VSCode:
 
-### 1. Installation
+### 1. Installation.
 First of all, we need to install [wemake-python-styleguide](https://wemake-python-stylegui.de/en/latest/ "wemake-python-styleguide"):
 
 ```bash
@@ -9,7 +9,7 @@ $ pip install --upgrade wemake-python-styleguide
 ```
 Which installs flake8 and all the necessary plugins.
 
-### 2. Settings
+### 2. Settings.
 Now, we need to make sure we have the following settings:
 
 ```js
@@ -22,4 +22,12 @@ Now, we need to make sure we have the following settings:
 ```
 To personalize this further read more about VSCode [linting](https://code.visualstudio.com/docs/python/linting).
 
-You will need to choose whether you want user or workspace [settings](https://code.visualstudio.com/docs/getstarted/settings). 
+You will need to choose whether you want user or workspace [settings](https://code.visualstudio.com/docs/getstarted/settings).
+
+### 3. Results.
+
+If everything was done correctly one should be able to see all problems in VSCode divided into Errors, Warnings, and Infos:
+
+![](https://github.com/GAA-UAM/scikit-fda/blob/feature/linting/linting.png)
+
+
