@@ -1,4 +1,4 @@
-## This is a guide to setup WPS linter in VSCode:
+## This is a guide to setup wemake-python-styleguide linter in Visual Studio Code:
 
 ### 1. Installation.
 First of all, we need to install [wemake-python-styleguide](https://wemake-python-stylegui.de/en/latest/ "wemake-python-styleguide"):
