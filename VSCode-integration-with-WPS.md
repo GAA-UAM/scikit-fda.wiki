@@ -32,4 +32,4 @@ If everything was done correctly one should be able to see all problems in VSCod
 
 ### 4. Notes.
 
-This will take into account the custom settings found in `setup.cfg`
+* This will take into account the custom settings found in `setup.cfg`
