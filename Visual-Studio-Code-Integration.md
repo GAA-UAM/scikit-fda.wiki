@@ -1,26 +1,22 @@
-## This is a guide to setup [WPS](https://wemake-python-stylegui.de/en/latest/ "wemake-python-styleguide") in [VSCode](https://code.visualstudio.com/docs/python/linting "Visual Studio Code"):
+## This is a guide to setup WPS linter in VSCode:
 
-First of all, let's make sure that wemake-python-styleguide is installed:
+### 1. Installation
+First of all, we need to make sure that [wemake-python-styleguide](https://wemake-python-stylegui.de/en/latest/ "wemake-python-styleguide") is installed:
 
-```py
+```bash
 $ conda activate
-$ pip install wemake-python-styleguide
-$ which flake8
+$ pip install --upgrade wemake-python-styleguide
 ```
+Which installs flake8 and all the necessary plugins.
 
-```shellscript
-
-if [ "$BLEG" != xxx ]; then command; fi
-
-```
+### 2. [Settings](https://code.visualstudio.com/docs/python/linting "Visual Studio Code")
+Now, we need to make sure we have at least the following settings:
 
 ```js
 {
     "python.linting.enabled": true,
     "python.linting.mypyEnabled": true,
     "python.linting.flake8Enabled": true,
-    "files.trimTrailingWhitespace": true,
-    "python.pythonPath": "/home/pedrorponga/anaconda3/bin/python",
-    "files.eol": "\n",
+    "python.pythonPath": "~/anaconda3/bin/python",
 }
 ```
