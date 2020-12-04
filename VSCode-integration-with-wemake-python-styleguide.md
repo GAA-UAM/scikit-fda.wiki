@@ -9,8 +9,8 @@ $ pip install --upgrade wemake-python-styleguide
 ```
 Which installs flake8 and all the necessary plugins.
 
-### 2. [Settings](https://code.visualstudio.com/docs/python/linting "Visual Studio Code")
-Now, we need to make sure we have at least the following settings:
+### 2. Settings
+Now, we need to make sure we have the following settings:
 
 ```js
 {
@@ -20,3 +20,6 @@ Now, we need to make sure we have at least the following settings:
     "python.pythonPath": "~/anaconda3/bin/python",
 }
 ```
+To personalize this further read more about VSCode [linting](https://code.visualstudio.com/docs/python/linting).
+
+You will need to choose whether you want user or workspace [settings](https://code.visualstudio.com/docs/getstarted/settings). 
