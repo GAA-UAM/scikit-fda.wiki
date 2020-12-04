@@ -1,4 +1,4 @@
-## Integration guide with the code editor [Visual Studio Code](https://code.visualstudio.com/docs/python/linting):
+## This is a guide to setup our custom linting in [Visual Studio Code](https://code.visualstudio.com/docs/python/linting):
 
 First of all, let's make sure that wemake-python-styleguide is installed:
 
