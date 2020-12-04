@@ -1,7 +1,7 @@
 ## This is a guide to setup WPS linter in VSCode:
 
 ### 1. Installation
-First of all, we need to make sure that [wemake-python-styleguide](https://wemake-python-stylegui.de/en/latest/ "wemake-python-styleguide") is installed:
+First of all, we need to install [wemake-python-styleguide](https://wemake-python-stylegui.de/en/latest/ "wemake-python-styleguide"):
 
 ```bash
 $ conda activate
