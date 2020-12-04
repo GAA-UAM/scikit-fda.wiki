@@ -30,4 +30,6 @@ If everything was done correctly one should be able to see all problems in VSCod
 
 ![](https://github.com/GAA-UAM/scikit-fda/blob/feature/linting/linting.png)
 
+### 4. Notes.
 
+This will take into account the custom settings found in `setup.cfg`
