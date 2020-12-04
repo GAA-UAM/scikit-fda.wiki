@@ -1,4 +1,4 @@
-## This is a guide to setup our custom linting in [Visual Studio Code](https://code.visualstudio.com/docs/python/linting):
+## This is a guide to setup [WPS](https://wemake-python-stylegui.de/en/latest/ "wemake-python-styleguide") in [VSCode](https://code.visualstudio.com/docs/python/linting "Visual Studio Code"):
 
 First of all, let's make sure that wemake-python-styleguide is installed:
 
