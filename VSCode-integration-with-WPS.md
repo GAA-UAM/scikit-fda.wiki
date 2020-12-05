@@ -10,15 +10,13 @@ $ pip install wemake-python-styleguide
 This installs flake8 and all the necessary plugins.
 
 ### 2. Settings.
-Now, we need to make sure we have the following settings:
+Now, we need to make sure we have the following settings in the settings file:
 
 ```js
-{
-    "python.linting.enabled": true,
-    "python.linting.mypyEnabled": true,
-    "python.linting.flake8Enabled": true,
-    "python.pythonPath": "~/anaconda3/bin/python",
-}
+"python.linting.enabled": true,
+"python.linting.mypyEnabled": true,
+"python.linting.flake8Enabled": true,
+"python.pythonPath": "~/anaconda3/bin/python",
 ```
 To personalize this further read more about VSCode [linting](https://code.visualstudio.com/docs/python/linting).
 
