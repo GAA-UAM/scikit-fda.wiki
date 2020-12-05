@@ -24,7 +24,7 @@ You will need to choose whether you want user or workspace [settings](https://co
 
 ### 3. Results.
 
-If everything was done correctly, one should be able to see all problems in VSCode divided into **errors**, **warnings**, and **infos**:
+If everything was done correctly, one should be able to see all problems in VSCode divided into **errors**🔴, **warnings**⚠️, and **infos**🔵:
 
 ![](https://github.com/GAA-UAM/scikit-fda/blob/feature/linting/linting.png)
 
