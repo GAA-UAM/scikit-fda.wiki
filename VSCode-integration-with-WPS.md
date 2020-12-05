@@ -5,7 +5,7 @@ First of all, we need to install [wemake-python-styleguide](https://wemake-pytho
 
 ```bash
 $ conda activate
-$ pip install --upgrade wemake-python-styleguide
+$ pip install wemake-python-styleguide
 ```
 This installs flake8 and all the necessary plugins.
 
