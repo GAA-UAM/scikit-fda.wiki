@@ -18,7 +18,7 @@ Now, we need to make sure we have the following settings in the settings file:
 "python.linting.flake8Enabled": true,
 "python.pythonPath": "~/anaconda3/bin/python",
 ```
-To personalize this further read more about VSCode [linting](https://code.visualstudio.com/docs/python/linting).
+To personalize this further, read more about VSCode [linting](https://code.visualstudio.com/docs/python/linting).
 
 You will need to choose whether you want user or workspace [settings](https://code.visualstudio.com/docs/getstarted/settings).
 
