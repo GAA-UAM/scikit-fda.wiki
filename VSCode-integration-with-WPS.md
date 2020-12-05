@@ -10,7 +10,7 @@ $ pip install wemake-python-styleguide
 This installs flake8 and all the necessary plugins.
 
 ### 2. Settings.
-Now, we need to make sure we have the following settings in the settings file:
+Now, we need to make sure we have the following in the [settings](https://code.visualstudio.com/docs/getstarted/settings) file:
 
 ```js
 "python.linting.enabled": true,
@@ -20,7 +20,6 @@ Now, we need to make sure we have the following settings in the settings file:
 ```
 To personalize this further, read more about VSCode [linting](https://code.visualstudio.com/docs/python/linting).
 
-You will need to choose whether you want user or workspace [settings](https://code.visualstudio.com/docs/getstarted/settings).
 
 ### 3. Results.
 
