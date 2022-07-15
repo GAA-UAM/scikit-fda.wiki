@@ -21,10 +21,10 @@ We should provide the functionality offered by the R `fda.usc` package. The foll
 # Datasets
 | Dataset              | Available |
 | -------------------- | --------- |
-| aemet                | 🅾️        |
-| MCO                  | 🅾️        |
+| aemet                | ✅        |
+| MCO                  | ✅        |
 | phoneme              | ✅        |
-| poblenou             | 🅾️        |
+| poblenou             | ✅        |
 | tecator              | ✅        |
 
 
