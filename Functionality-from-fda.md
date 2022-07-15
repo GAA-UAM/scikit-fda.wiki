@@ -23,9 +23,9 @@ We should provide the functionality offered by the R `fda` package. The followin
 | Dataset              | Available |
 | -------------------- | --------- |
 | CanadianWeather      |     ✅    |
-| gait                 |     🅾️    |
-| growth               |     🅾️    |
-| handwrit             |     🅾️    |
+| gait                 |     ✅    |
+| growth               |     ✅    |
+| handwrit             |     ✅    |
 | infantGrowth         |     🅾️    |
 | landmark.reg.expData |     🅾️    |
 | lip                  |     🅾️    |
@@ -45,13 +45,13 @@ We should provide the functionality offered by the R `fda` package. The followin
 | `AmpPhaseDecomp`           | ✅     | `fda.registration.mse_decomposition`                            |
 | `argvalsy.swap`            | 📴     |
 | `arithmetic.basisfd`       | ✅     | Equality operator for `Basis`                                   |
-| `arithmetic.fd`            | 🅾️     | Overload several operators for `FDataBasis`                     |
+| `arithmetic.fd`            | ✅     | Overload several operators for `FDataBasis`                     |
 | `as.array3`                | 📴     |
 | `as.fd`                    | 🅿️     | `FDataBasis` constructor                                        | Missing construct from spline objects                          |
 | `as.POSIXct1970`           | 📴     |
 | `axisIntervals`            | 📴     |
 | `basisfd.product`          | ✅     | `basis_of_product` method of `Basis` objects                    |
-| `bifd`                     | 🅾️     | `FDataBasis` constructor                                        | Missing support for multiple dimensions                        |
+| `bifd`                     | ✅     | `FDataBasis` constructor                                        | 
 | `bifdPar`                  | 📴     | The functions should accept a list of parameters instead        |
 | `bsplinepen`               | ✅     | `penalty` method overwritten in `BSpline` class                 |
 | `bsplineS`                 | ✅     | `_compute_matrix` method overwritten in `BSpline` class         |
@@ -77,7 +77,7 @@ We should provide the functionality offered by the R `fda` package. The followin
 | `Data2fd`                  | ✅     | `from_data` factory method of class `FDataBasis`                | Review and replace strings with enums                          |
 | `dateAccessories`          | 📴     |
 | `density.fd`               | 🅾️     |
-| `deriv.fd`                 | 🅾️     |
+| `deriv.fd`                 | ✅     |
 | `df.residual.fRegress`     | 🅾️     |
 | `df2lambda`                | 🅾️     |
 | `dirs`                     | 📴     |
@@ -87,7 +87,7 @@ We should provide the functionality offered by the R `fda` package. The followin
 | `eval.bifd`                | 📴     |
 | `eval.fd`                  | ✅     | `evaluate` method and `__call__` operator of class `FDataBasis` |
 | `eval.monfd`               | 🅾️     |
-| `eval.penalty`             | ✅     | `penalty` method in `Basis` class                               | 
+| `eval.penalty`             | ✅     | `penalty` objects                               | 
 | `eval.posfd`               | 🅾️     | 
 | `evaldiag.bifd`            | 📴     |
 | `expon`                    | 🅾️     |
@@ -135,7 +135,7 @@ We should provide the functionality offered by the R `fda` package. The followin
 | `norder`                   | ✅     | `order` attribute in `BSpline` class                            |
 | `objAndNames`              | 📴     |
 | `odesolv`                  | 📴     |
-| `pca.fd`                   | 🅾️     |
+| `pca.fd`                   | ✅     |
 | `pda.fd`                   | 🅾️     |
 | `pda.overlay`              | 🅾️     | Part of a plotting API                                          |
 | `phaseplanePlot`           | 🅾️     | Part of a plotting API                                          |
@@ -144,7 +144,7 @@ We should provide the functionality offered by the R `fda` package. The followin
 | `plot.fd`                  | ✅     | `plot` method in `FDataBasis` class                             |
 | `plot.Lfd`                 | 🅾️     | Part of a plotting API                                          |
 | `plot.lmWinsor`            | 🅾️     | Part of a plotting API                                          |
-| `plot.pca.fd`              | 🅾️     | Part of a plotting API                                          |
+| `plot.pca.fd`              | ✅     | Part of a plotting API                                          |
 | `plot.pda.fd`              | 🅾️     | Part of a plotting API                                          |
 | `plotbeta`                 | 🅾️     | Part of a plotting API                                          |
 | `plotfit`                  | 🅾️     | Part of a plotting API                                          |
