@@ -16,7 +16,8 @@ If you plan to work on several Python projects, it is also advisable to use diff
 
 ## Install the project from source
 
-You then need to change to the cloned directory and install the project using
+You then need to change to the cloned directory and install the project using the following commands while inside your environment:
+
 ```sh
 cd scikit-fda
 pip install -e .
@@ -37,7 +38,27 @@ pytest
 ```
 This will execute the tests. You will see the files where the tests are found, and a green dot for each test that passes. A yellow "s" indicates skipped tests and failed tests are shown with a red "F".
 
-# 4. Install and configure your IDE
+# 4. Generate documentation locally
+
+The documentation can also be generated locally.
+It is recommended to do that when you change docstrings or examples, before submitting the final version.
+In order to be able to generate the documentation you will need to install Sphinx as well as a few plugins.
+All the necessary packages for the documentation are listed in `readthedocs-requirements.txt`, so you can install them as:
+
+```sh
+pip install -r readthedocs-requirements.txt
+```
+
+Then, from the project directory, you can generate the online documentation by doing:
+
+```sh
+cd docs
+make html
+```
+
+The generated documentation will then be inside the `_build/html` subdirectory of `docs`.
+
+# 5. Install and configure your IDE
 
 It is recommended to use an IDE for your development.
 With an IDE you can automate some tasks, such as code formatting, and Mypy and flake8 running.
