@@ -1,18 +1,28 @@
 This is a guide to setup your IDE to use the tools necessary for scikit-fda development.
 
 # 1. Installation.
-First of all, we need to install [mypy](http://mypy-lang.org/) and [wemake-python-styleguide](https://wemake-python-stylegui.de/en/latest/ "wemake-python-styleguide"):
+First of all, we need to install [isort](https://github.com/PyCQA/isort), [mypy](http://mypy-lang.org/) and [wemake-python-styleguide](https://wemake-python-stylegui.de/en/latest/ "wemake-python-styleguide"):
 
 ```bash
 $ conda activate <my_environment>
-$ pip install mypy wemake-python-styleguide
+$ pip install isort mypy wemake-python-styleguide
 ```
-This installs mypy, flake8 and all the necessary plugins.
+This installs isort, mypy, flake8 and all the necessary plugins.
 
 # 2. IDE settings.
 
 This includes the IDE-specific configuration.
 Go to the subsection that correspond with your IDE.
+
+## Eclipse
+
+Make sure you have [PyDev](https://www.pydev.org/) installed.
+
+Open the Window/Preferences menu. Go to PyDev/Editor/Code Analysis and mark "Do code analysis?".
+Go to the Flake8 subsection, mark "Use Flake8?" and add as arguments to pass to flake8 "--format=default".
+Go to the Mypy subsection, mark "Use Mypy?" and add as arguments "--follow-imports=silent --show-column-numbers --show-error-codes --strict-equality --strict --implicit-reexport".
+
+Go to PyDev/Editor/Code Style/Imports and in "Select import engine to be used" choose "isort".
 
 ## VSCode
 
