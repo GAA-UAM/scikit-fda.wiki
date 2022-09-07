@@ -38,7 +38,7 @@ To personalize this further, read more about VSCode [linting](https://code.visua
 
 If everything was done correctly, one should be able to see all of the problems in VSCode divided into **errors** 🔴, **warnings** ⚠️, and **infos** 🔵:
 
-![](https://github.com/GAA-UAM/scikit-fda/blob/develop/linting.png)
+![linting](https://user-images.githubusercontent.com/2364173/188872492-dbb80404-293d-4b1c-9679-4c59860d1558.png)
 
 # 3. Notes.
 
