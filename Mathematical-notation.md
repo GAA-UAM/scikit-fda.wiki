@@ -6,8 +6,8 @@ The name used to denote a particular variable usually depends on its type:
 
 - Scalars: in lowercase, like $x$.
   - A exception is made for quantities that are used as limits for counters, which are in uppercase (e.g. $N$)
-- Vectors: in bold and lowercase, like $\boldsymbol{x}$.
-- Matrices: in bold and uppercase, like $\boldsymbol{X}$.
+- Vectors: in bold and lowercase, like $\mathbf{x}$.
+- Matrices: in bold and uppercase, like $\mathbf{X}$.
 - Functions: in lowercase, like $x$.
 - Sets and sequences: 🔴 ???
 - Random variables, random vectors, stochastic processes: in uppercase, like $X$.
