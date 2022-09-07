@@ -26,4 +26,5 @@ We then give a list of some symbols that we always use for some quantities, in o
 - If there is a target for the problem (for example in regression or classification problems), the target associated with $x_n$ will be denoted as $y_n$.
 - The domain of the functions will be denoted as $\mathcal{T}$.
 - In the case that the functions are vector-valued or not univariate, $P$ will denote the domain dimension and $Q$ the codomain dimension. Thus we could write $x_n: \mathcal{T} \subset \mathbb{R}^P \to \mathbb{R}^Q$. If there is no need of mentioning these cases, omit them for simplicity.
-- If the observations are discretized on the same grid points, the number of grid points for each dimension will be denoted as $\\{M_p\\}_{p=1}^P$. If there is only one domain dimension, we should use just $M$ for simplicity. 
+- If the observations are discretized on the same grid points, the number of grid points for each dimension will be denoted as $\\{M_p\\}_{p=1}^P$. If there is only one domain dimension, we should use just $M$ for simplicity.
+- For classification problems, the number of classes will be denoted as $K$. The classes themselves will be referred as by number for simplicity. Thus $y_n \in \\{1, \ldots, K\\}$.
