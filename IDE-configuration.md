@@ -21,7 +21,7 @@ Make sure you have [PyDev](https://www.pydev.org/) installed.
 1. Open the Window/Preferences menu.
 2. Go to PyDev/Editor/Code Analysis and mark "Do code analysis?".
 3. Go to the Flake8 subsection, mark "Use Flake8?" and add as arguments to pass to flake8 `--format=default`.
-4. Go to the Mypy subsection, mark "Use Mypy?" and add as arguments `--follow-imports=silent --show-column-numbers --show-error-codes --strict-equality --strict --implicit-reexport`.
+4. Go to the Mypy subsection, mark "Use Mypy?" and add as arguments `--follow-imports=silent --show-column-numbers --show-error-codes`.
 5. Go to PyDev/Editor/Code Style/Imports and in "Select import engine to be used" choose "isort".
 
 ## VSCode
