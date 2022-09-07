@@ -1,4 +1,4 @@
-Notation to follow in scikit-fda documentation and related publications, if possible:
+Notation to follow in scikit-fda documentation and related publications, if possible. The red circles (🔴) indicate points that we should discuss.
 
 # Naming variables
 
@@ -29,6 +29,7 @@ We then give a list of some symbols that we always use for some quantities, in o
     - 🔴 Notation for the sequence of targets?
 - In the case that the functions are vector-valued or not univariate, $P$ will denote the domain dimension and $Q$ the codomain dimension. If there is no need of mentioning these cases, omit them for simplicity.
 - The domain of the functions will be denoted as $\mathcal{T}$. We usually use the variable $t$ to denote a particular point of the domain. If the domain dimension is not one, remember to use vector notation $\boldsymbol{t} = (t_1, \ldots, t_P)$.
+    - 🔴 Thus $x_n$ is a function, while $x_n(t)$ is its value at point $t$.
 - Given the above we could write $x_n: \mathcal{T} \subset \mathbb{R}^P \to \mathbb{R}^Q$.
 - If the observations are discretized on the same grid points, the number of grid points for each dimension will be denoted as $\\{M_p\\}_{p=1}^P$. If there is only one domain dimension, we should use just $M$ for simplicity.
 - For classification problems, the number of classes will be denoted as $K$. The classes themselves will be referred as by number for simplicity. Thus $y_n \in \\{1, \ldots, K\\}$.
