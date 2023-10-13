@@ -13,7 +13,7 @@ These steps are intended as a short guide on how to make a release. Right now, a
     git flow release start X.Y.Z
     ```
 3. Update the version in `__init__.py` to `X.Y.Z` (remove the `.devN` extension).
-4. Push the branch to the remote und wait for all test to pass.
+4. Push the branch to the remote und wait for all tests to pass.
 5. Finish the release branch:
     ```bash
     git flow release finish X.Y.Z
