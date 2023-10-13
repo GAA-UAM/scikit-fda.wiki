@@ -7,12 +7,12 @@ These steps are intended as a short guide on how to make a release. Right now, a
 
 # Creating a release branch
 
-1. Check the version of the release. Normally, the develop branch should already have a version `X.Y.Z.dev` in `__init__.py`, and the release version should be `X.Y.Z`. However it is important to check if there have been breaking changes since the last released version and the major number has not been changed. In that case, we should increase the major version and reset the minor version at this point.
+1. Check the version of the release. Normally, the develop branch should already have a version `X.Y.Z.devN` in `__init__.py`, and the release version should be `X.Y.Z`. However it is important to check if there have been breaking changes since the last released version and the major number has not been changed. In that case, we should increase the major version and reset the minor version at this point.
 2. Create a release branch using Gitflow:
     ```bash
     git flow release start X.Y.Z
     ```
-3. Update the version in `__init__.py` to `X.Y.Z` (remove the `.dev` extension).
+3. Update the version in `__init__.py` to `X.Y.Z` (remove the `.devN` extension).
 4. Push the branch to the remote und wait for all test to pass.
 5. Finish the release branch:
     ```bash
@@ -28,5 +28,5 @@ These steps are intended as a short guide on how to make a release. Right now, a
     - Check the box to make a new discussion in the Announcements section.
 
 # Updating develop version
-1. Change the version in `__init__.py` in the develop branch. Increase minor version and add `.dev` suffix.
+1. Change the version in `__init__.py` in the develop branch. Increase minor version and add `.devN` suffix.
 2. Change the version displayed in the web for the stable branch in `docs/_static/switcher.json`.
