@@ -43,10 +43,10 @@ This will execute the tests. You will see the files where the tests are found, a
 The documentation can also be generated locally.
 It is recommended to do that when you change docstrings or examples, before submitting the final version.
 In order to be able to generate the documentation you will need to install Sphinx as well as a few plugins.
-All the necessary packages for the documentation are listed in `readthedocs-requirements.txt`, so you can install them as:
+All the necessary packages for the documentation are listed inside the optional dependence `docs`, so you can install them as:
 
 ```sh
-pip install -r readthedocs-requirements.txt
+pip install ".[docs]"
 ```
 
 Then, from the project directory, you can generate the online documentation by doing:
