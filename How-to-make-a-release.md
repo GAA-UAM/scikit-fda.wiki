@@ -7,7 +7,7 @@ These steps are intended as a short guide on how to make a release. Right now, a
 
 # Creating a release branch
 
-1. Check the version of the release. Normally, the develop branch should already have a version `X.Y.Z.devN` in `__init__.py`, and the release version should be `X.Y.Z`. However it is important to check if there have been breaking changes since the last released version and the major number has not been changed. In that case, we should increase the major version and reset the minor version at this point.
+1. Check the version of the release. Normally, the develop branch should already have a version `X.Y.Z.devN` in `__init__.py`, and the release version should be `X.Y.Z`. However it is important to check if there have been breaking changes since the last released version and the major number has not been changed. In that case, we should increase the major version and reset the minor version at this point. Do NOT remove the ".devN" extension yet.
 2. Create a release branch using Gitflow:
     ```bash
     git flow release start X.Y.Z
