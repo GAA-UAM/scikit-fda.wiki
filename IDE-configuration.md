@@ -26,7 +26,8 @@ Make sure you have [PyDev](https://www.pydev.org/) installed.
 
 ## VSCode
 
-We need to make sure we have the following in the [settings](https://code.visualstudio.com/docs/getstarted/settings) file:
+You need to install the MyPy, Flake8 and Ruff extensions.
+Make sure that they are enabled in the [settings](https://code.visualstudio.com/docs/getstarted/settings) file:
 
 ```js
 "python.linting.enabled": true,
