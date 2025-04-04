@@ -4,6 +4,7 @@ These steps are intended as a short guide on how to make a release. Right now, a
 
 1. Pull recent changes in the develop branch.
 2. Check that all the tests pass and the docs are generated correctly.
+3. Build locally and check with twine.
 
 # Creating a release branch
 
