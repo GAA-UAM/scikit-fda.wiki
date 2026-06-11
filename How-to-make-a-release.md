@@ -5,6 +5,10 @@ These steps are intended as a short guide on how to make a release. Right now, a
 1. Pull recent changes in the develop branch.
 2. Check that all the tests pass and the docs are generated correctly.
 3. Build locally and check with twine.
+  ```
+  python -m build
+  python -m twine check dist/*
+  ```
 
 # Creating a release branch
 
@@ -14,13 +18,14 @@ These steps are intended as a short guide on how to make a release. Right now, a
     git flow release start X.Y.Z
     ```
 3. Update the version in `__init__.py` to `X.Y.Z` (remove the `.devN` extension).
-4. Push the branch to the remote und wait for all tests to pass.
-5. Finish the release branch:
+4. Update the changelog, if any.
+5. Push the branch to the remote und wait for all tests to pass.
+6. Finish the release branch:
     ```bash
     git flow release finish X.Y.Z
     ```
     This step updates master and develop locally, and removes the release branch.
-6. Push develop, master and tags, and wait for the tests to pass.
+7. Push develop, master and tags, and wait for the tests to pass.
 
 # Publishing the tag
 
